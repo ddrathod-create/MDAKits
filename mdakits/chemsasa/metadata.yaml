@@ -15,19 +15,17 @@
 # Required entries
 #------------------------------------------------------------
 ## str: name of the project (the respository name)
-project_name: MYPROJECT
+project_name: ChemSASA
 
 ## List(str): a link to the authors file (preferred) or a list of authors 
 authors:
-  - https://github.com/GH_HOST_ACCOUNT/MYPROJECT/blob/main/AUTHORS.md
+  - https://github.com/ddrathod-create/ChemSASA/blob/main/AUTHORS.md
 
 ## List(str): a list of maintainers
 ## Please note these _must_ be GitHub handles
 ## The maintainers will be tagged in issues if their MDAKit is failing.
 maintainers:
-  - NAME1
-  - OPTIONAL_NAME2
-  - OPTIONAL_NAME3
+  - Dhanashri Rathod
 
 ## str: a free form description of the mdakit
 description:
